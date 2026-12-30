@@ -31,7 +31,7 @@ import { Reveal } from "@/components/motion/reveal";
  *   不用 t.rich + {link} 占位符（next-intl 4.x 在静态导出 SSR 下行为异常）。
  */
 const CLOUD_SYNC_HREF =
-  "https://craft-docs.acecrush.dev/zh/guide/06-cloud-sync.html";
+  "https://ainnis.net/docs/zh/guide/06-cloud-sync.html";
 
 export function CraftPageContent() {
   const t = useTranslations("nav");

@@ -13,7 +13,7 @@ import { Reveal } from "@/components/motion/reveal";
 /**
  * Download - 双产品分组（plan 001 §4-10）。
  *
- * 组 A · AceCrush Craft：Android APK 主下载 + iOS TestFlight 公开邀请。
+ * 组 A · AInnis Craft：Android APK 主下载 + iOS TestFlight 公开邀请。
  * 组 B · Swing Analysis：桌面端主下载（`/releases/latest` → GitHub 302 到当前最新版本页）。
  *   仅桌面端，使用 `md:grid-cols-2` 让卡片独占左列与 Craft Android 块同宽，右列留白。
  *   安装文档入口已上移到 SwingSection / BrandHero（hero 与产品区各一处），本区不再重复。
@@ -33,7 +33,7 @@ import { Reveal } from "@/components/motion/reveal";
  *   DownloadSection 保留旧/特殊场景调用（如未来要重新合并），新代码请直接用块组件。
  */
 const APK_FALLBACK_URL = "https://www.pgyer.com/acecrushcraft";
-const APK_FILE_SIZE = "50 MB";
+const APK_FILE_SIZE = "55 MB";
 const IOS_TESTFLIGHT_URL = "https://testflight.apple.com/join/PF2Qqgtc";
 const SWING_RELEASES_URL =
   "https://github.com/acecrush-dev/swing-analysis-app/releases/latest";

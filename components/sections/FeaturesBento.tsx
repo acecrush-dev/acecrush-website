@@ -3,17 +3,17 @@
 import {
   BellRinging,
   Calculator,
-  ChalkboardTeacher,
   CloudArrowDown,
   Ruler,
   TennisBall,
+  Watch,
 } from "@phosphor-icons/react/dist/ssr";
 import { useTranslations } from "next-intl";
 import { Reveal } from "@/components/motion/reveal";
 import { FeatureCard, type FeatureCardTone } from "@/components/sections/FeatureCard";
 
 /**
- * Features - AceCrush Craft 特性网格。
+ * Features - AInnis Craft 特性网格。
  *
  * plan 001 §4-7：
  *   - FeatureCard 抽到 components/sections/FeatureCard.tsx 共享（SwingSection 复用）
@@ -33,8 +33,12 @@ import { FeatureCard, type FeatureCardTone } from "@/components/sections/Feature
  *     文案内同时描述 AI 测与手工测两条路径，内容二合一
  *   - 末尾新增两块：「Tactical board 战术板」、「Private data sync 私人数据同步」
  *   - 6 项满铺 3 × 2 grid，无需再留空
+ *
+ * 2026-12-29 按 app 现状同步（app 端 HIDDEN=tactics，战术板运行时隐藏）：
+ *   - item5「战术板」→「我的设备 / My Devices」（手表 BLE 配对 + 训练会话同步）
+ *   - item5 图标 ChalkboardTeacher → Watch
  */
-const ICONS = [Ruler, TennisBall, BellRinging, Calculator, ChalkboardTeacher, CloudArrowDown] as const;
+const ICONS = [Ruler, TennisBall, BellRinging, Calculator, Watch, CloudArrowDown] as const;
 
 const TONES: readonly FeatureCardTone[] = [
   "accent",

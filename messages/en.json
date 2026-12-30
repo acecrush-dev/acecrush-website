@@ -1,13 +1,13 @@
 {
   "site": {
-    "brandName": "AceCrush",
+    "brandName": "AInnis",
     "tagline": "Tennis Tech Tools",
-    "description": "Local-first tennis tools from AceCrush: AceCrush Craft for grip size, racket profiles and stringing data on Android, syncing through your own Supabase account with no central AceCrush server, plus Swing Analysis for automatic swing segmentation on the desktop."
+    "description": "Local-first tennis tools from AInnis: AInnis Craft for grip size, racket profiles, stringing data and smartwatch sessions on Android, syncing through your own Supabase account with no central AInnis server, plus Swing Analysis for automatic swing segmentation on the desktop."
   },
   "nav": {
     "navLabel": "Main navigation",
     "skipToContent": "Skip to main content",
-    "productCraft": "AceCrush Craft",
+    "productCraft": "AInnis Craft",
     "productSwing": "Swing Analysis",
     "download": "Download",
     "faq": "FAQ",
@@ -25,9 +25,9 @@
   "brandHero": {
     "eyebrow": "Two products, one toolkit",
     "headline": "Tennis tech that\nruns on your device.",
-    "subtext": "AceCrush makes small, focused tools for tennis enthusiasts and players. Your measurements stay on your phone. Your records sync through your own Supabase account, so they follow you across devices.",
+    "subtext": "AInnis makes small, focused tools for tennis enthusiasts and players. Your measurements stay on your phone. Your records sync through your own Supabase account, so they follow you across devices.",
     "craftCardTag": "Mobile app",
-    "craftCardBody": "Measure your grip size from a palm photo, keep a profile for every racket, log each restring with expiry reminders, and convert tension across DT, RT, lbs and kg. iOS is in TestFlight.",
+    "craftCardBody": "Measure your grip size from a palm photo, keep a profile for every racket, log each restring with expiry reminders, pair a smartwatch to sync your swing data, and convert tension across DT, RT, lbs and kg. iOS is in TestFlight.",
     "craftCardPlatform": "Android · iOS (TestFlight)",
     "craftCardDocsLabel": "Docs",
     "swingCardTag": "Desktop app",
@@ -37,7 +37,7 @@
   },
   "products": {
     "craft": {
-      "name": "AceCrush Craft",
+      "name": "AInnis Craft",
       "tagline": "Tennis Gear Data Toolkit",
       "intro": {
         "eyebrow": "",
@@ -76,19 +76,19 @@
         "item3Body": "Record string type, stringing date and tension for each restring, set an expiry reminder, and get notified before and on the due date.",
         "item4Title": "Tension conversion",
         "item4Body": "Switch between DT and RT tension readings at a glance, so the number on the stringing machine matches what your racket spec sheet asks for.",
-        "item5Title": "Tactical board",
-        "item5Body": "Sketch serves, returns and patterns on a tennis court canvas. Save tactic boards alongside a match so the next time you face the same opponent you can replay what worked.",
+        "item5Title": "My Devices",
+        "item5Body": "Pair an AInnis smartwatch over Bluetooth and bring the sessions it recorded into the phone: workout duration, stroke count, heart rate and calories, and per-swing stats, all browsable one by one. Once paired, leaving the My Devices page open reconnects and syncs on its own. Huawei wearables only for now.",
         "item6Title": "Private data sync",
-        "item6Body": "All records sync through your own Supabase project: grip measurements, racket profiles, restring logs, tactic boards and photos. Only you can see them. The local SQLite stays the source of truth on the device so the app keeps working offline."
+        "item6Body": "All records sync through your own Supabase project: grip measurements, racket profiles, restring logs, watch devices and training sessions, and photos. Only you can see them. The local SQLite stays the source of truth on the device so the app keeps working offline."
       },
       "privacyStrip": {
         "heading": "Your photos sync with your account.",
         "body": "AI measurement runs on-device for the inference. Both the photo and the result are saved to your Supabase account, the photo in a private Storage bucket, so they follow you across devices once you explicitly push sync from one device and pull sync on the others. Local deletes do not propagate on their own."
       },
       "download": {
-        "productHeading": "AceCrush Craft",
+        "productHeading": "AInnis Craft",
         "androidLabel": "Android",
-        "androidBody": "Primary platform today. Minimum Android 7.0 (API 24), target API 34, about {fileSize}. No root and no Google Play Services required.",
+        "androidBody": "Primary platform today. Minimum Android 7.0 (API 24), target API 36, about {fileSize}. No root and no Google Play Services required.",
         "androidCta": "Download APK",
         "androidNote": "Android blocks unknown sources on first install. Open Settings, Apps, Special app access, Install unknown apps, allow this source, then tap the APK again.",
         "iosLabel": "iOS",
@@ -97,7 +97,7 @@
         "iosNote": "Tap to open TestFlight on your iPhone and accept the invite. You'll need the Apple ID signed into your device to install the build."
       },
       "faq": {
-        "heading": "AceCrush Craft Related",
+        "heading": "AInnis Craft Related",
         "q1": "How do I get the most out of AI measurement, and is it accurate?",
         "a1": "Lay the A4 sheet flat on the table, place your palm on it, and line the four edges of the sheet tightly against the green frame on screen, with no gap and no overhang. Fingers and heel must stay fully inside the frame. Shoot straight down. When those conditions hold, the recommended size is reliable within one adjacent size, with a confidence hint shown on the result card. We do not claim millimeter precision and we do not fabricate percentages.",
         "q2": "Do I have to use A4 paper, and what about the green frame?",
@@ -153,7 +153,7 @@
   },
   "download": {
     "heading": "Downloads",
-    "subheading": "AceCrush Craft ships as an Android APK today. Swing Analysis runs from source while packaged desktop builds are in progress."
+    "subheading": "AInnis Craft ships as an Android APK today. Swing Analysis runs from source while packaged desktop builds are in progress."
   },
   "faq": {
     "heading": "FAQ"
@@ -162,7 +162,7 @@
     "supportLink": "Support",
     "privacyLink": "Privacy policy",
     "termsLink": "Terms of service",
-    "copyright": "© {year} AceCrush. All rights reserved."
+    "copyright": "© {year} AInnis. All rights reserved."
   },
   "notFound": {
     "code": "404",
@@ -172,18 +172,19 @@
   },
   "privacy": {
     "title": "Privacy policy",
-    "effective": "Effective: September 17, 2026",
+    "effective": "Effective: August 21, 2026",
     "section1Title": "Your account, your data",
-    "section1Body": "Your records in AceCrush Craft (grip size measurements, racket profiles, restring logs, and the photos you take for measurement) live in your own Supabase account. Only you can see them, and AceCrush does not run any extra backend on top of it: the Supabase project IS where your data is stored. Your device keeps a local copy too, so the app keeps working offline.",
+    "section1Body": "Your records in AInnis Craft (grip size measurements, racket profiles, restring logs, watch devices and training sessions, and the photos you take for measurement) live in your own Supabase account. Only you can see them, and AInnis does not run any extra backend on top of it: the Supabase project IS where your data is stored. Your device keeps a local copy too, so the app keeps working offline.",
     "section2Title": "Sync across every device you sign in to",
     "section2Body": "Sign in with the same Supabase account on another device (Android today, iOS in TestFlight beta, desktop later) and your records show up there too. Sign out on a device and its local copy gets cleared the next time it syncs.",
     "section3Title": "Permissions",
     "section3Camera": "Camera (android.permission.CAMERA): used only on the AI measurement screen. Revoke in system settings to disable.",
     "section3Notification": "Notifications (android.permission.POST_NOTIFICATIONS): used only for restring expiry reminders. Disable in system settings.",
+    "section3Bluetooth": "Bluetooth (android.permission.BLUETOOTH_SCAN / BLUETOOTH_CONNECT, iOS NSBluetoothAlwaysUsageDescription): used only to pair with the smartwatch and pull in its training data. Revoke in system settings to disable.",
     "section4Title": "Camera and AI measurement",
-    "section4Body": "When you take a measurement photo, the app processes it on-device with MediaPipe HandLandmarker. If your hardware cannot keep up, the photo is sent once to our server-side OpenCV plus MediaPipe pipeline. Either way, the result and the photo itself are then saved to your Supabase Storage bucket, scoped per user. We do not retain the photo on the server after it lands in your bucket.",
+    "section4Body": "When you take a measurement photo, the recognition runs entirely on your device (MediaPipe HandLandmarker): the photo is never uploaded to a server for analysis, it is processed in memory, and it is never auto-saved to your gallery, so saving it is up to you. With cloud sync on, the result and the photo itself are then stored in your own private Supabase Storage bucket, scoped per user. Once it lands in your bucket, we keep no copy.",
     "section5Title": "Third-party services",
-    "section5Body": "Your login and your data are handled by Supabase (supabase.com). We do not run any other backend on top of it. The app also uses these open source libraries locally: Flutter, drift, flutter_local_notifications, url_launcher, opencv_dart, MediaPipe Tasks Vision. None of them send data anywhere.",
+    "section5Body": "Your login and your data are handled by Supabase (supabase.com). We do not run any other backend on top of it. The app also bundles a set of open source components (UI framework, local database, camera and image processing, on-device machine learning models, notifications); they run locally, collect no personal data, and never send anything back to our servers. The full list is on the in-app Open Source Licenses screen.",
     "section6Title": "Updates and contact",
     "section6Body": "Policy updates ship with new app releases and are reflected both in the in-app Settings - Privacy policy screen and on this page. Questions: acecrushdev@gmail.com."
   },
@@ -191,15 +192,15 @@
     "title": "Terms of service",
     "effective": "Effective: September 16, 2026",
     "section1Title": "Acceptance",
-    "section1Body": "By installing or using AceCrush Craft or Swing Analysis you agree to these terms. If you do not agree, do not install or use the software.",
+    "section1Body": "By installing or using AInnis Craft or Swing Analysis you agree to these terms. If you do not agree, do not install or use the software.",
     "section2Title": "License",
     "section2Body": "Both applications are provided as free, personal-use tools. You may install them on devices you own, back up your local data, and use them for non-commercial tennis training and stringing work. You may not resell, sublicense, or redistribute the binaries or source.",
     "section3Title": "No warranty",
     "section3Body": "The software is provided as is, without warranty of any kind. Grip size recommendations and swing segmentation are heuristic aids, not coaching. Always cross-check with a qualified coach before changing equipment or technique based on the output.",
     "section4Title": "Limitation of liability",
-    "section4Body": "AceCrush is not liable for any indirect, incidental, or consequential damages arising from the use of the software, including but not limited to equipment damage, missed restring windows, or training decisions made on the basis of app output.",
+    "section4Body": "AInnis is not liable for any indirect, incidental, or consequential damages arising from the use of the software, including but not limited to equipment damage, missed restring windows, or training decisions made on the basis of app output.",
     "section5Title": "Third-party components",
-    "section5Body": "Both apps rely on open source libraries listed in their respective repositories. Their licenses apply to their components only and do not extend the warranty or liability of AceCrush.",
+    "section5Body": "Both apps rely on open source libraries listed in their respective repositories. Their licenses apply to their components only and do not extend the warranty or liability of AInnis.",
     "section6Title": "Updates and contact",
     "section6Body": "These terms may be updated with new releases. Material changes will be highlighted in the release notes. Questions: acecrushdev@gmail.com."
   }

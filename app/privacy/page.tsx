@@ -20,7 +20,7 @@ export default function PrivacyPage() {
         { title: t("section2Title"), body: t("section2Body") },
         {
           title: t("section3Title"),
-          list: [t("section3Camera"), t("section3Notification")],
+          list: [t("section3Camera"), t("section3Notification"), t("section3Bluetooth")],
         },
         { title: t("section4Title"), body: t("section4Body") },
         { title: t("section5Title"), body: t("section5Body") },

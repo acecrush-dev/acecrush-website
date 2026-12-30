@@ -12,9 +12,9 @@ import { BrandLogo } from "@/components/brand/BrandLogo";
  *   plan 001 §4-13 原本有 footer；2026-09-05 用户撤掉整块 footer。
  *   2026-09-16 恢复 footer，Contact 下放改名 Support，加 Privacy / Terms / 版权。
  *   同日反馈「footer 要居中一些 + 加 logo」→ 三段单列居中堆叠。
- *   同日反馈「logo+AceCrush 与链接并排」→ 第一行 [logo+brand 左 | 链接 右] + 版权居中第二行。
+ *   同日反馈「logo+AInnis 与链接并排」→ 第一行 [logo+brand 左 | 链接 右] + 版权居中第二行。
  *   同日参考 latuvo.com 布局：footer 改成单行 flex bar（space-between + flex-wrap）：
- *     左侧 [ BrandLogo + AceCrush ] · 中部 [ Support · Privacy · Terms ] · 右侧版权行。
+ *     左侧 [ BrandLogo + AInnis ] · 中部 [ Support · Privacy · Terms ] · 右侧版权行。
  *     窄屏 wrap 后各组自然换行居中。
  *
  * 参考 latuvo 间距：bar 上下 padding `36px 0 48px`、横向 gap `20px`、链接间距 `24px`。

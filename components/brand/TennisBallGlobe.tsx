@@ -51,7 +51,7 @@ const MARKERS: MarkerSpec[] = [
     lon: -55,
     lat: 18,
     color: "#2563EB", // blue
-    label: "AceCrush Craft",
+    label: "AInnis Craft",
     sub: "Android · grip + stringing",
     targetId: "#craft",
   },

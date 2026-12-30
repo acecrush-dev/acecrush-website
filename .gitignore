@@ -35,3 +35,6 @@ tsconfig.tsbuildinfo
 .claude
 plans
 next-env.d.ts
+
+# 文档站构建产物（由 scripts/build-docs.sh 生成，不入库）
+public/docs/

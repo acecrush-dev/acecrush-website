@@ -42,12 +42,12 @@ fi
 SKIP_DNS=0
 if [ "${1:-}" = "--skip-dns" ]; then SKIP_DNS=1; fi
 
-CF_ZONE="${CF_ZONE:-acecrush.dev}"
+CF_ZONE="${CF_ZONE:-ainnis.net}"
 : "${CF_API_KEY:?need CF_API_KEY (Cloudflare API Token)}"
 : "${CF_EMAIL:?need CF_EMAIL}"
 DRY_RUN="${DRY_RUN:-0}"
 
-VERCEL_IP="76.76.21.21"
+VERCEL_CNAME="cname.vercel-dns.com"
 
 if [ "$SKIP_DNS" -eq 0 ]; then
   echo "==> [1/4] update Cloudflare DNS -> Vercel"
@@ -82,8 +82,10 @@ if [ "$SKIP_DNS" -eq 0 ]; then
     fi
   }
 
-  update_record A "$CF_ZONE" "$VERCEL_IP"
-  update_record CNAME "www.$CF_ZONE" "cname.vercel-dns.com"
+  # apex 用 CNAME（Cloudflare 根域自动 flatten），与 www 走同一批 Vercel IP。
+  # 2026-12-29：原来 apex 指 A 76.76.21.21，实测该 IP 在国内/本机 TCP 直接超时。
+  update_record CNAME "$CF_ZONE" "$VERCEL_CNAME"
+  update_record CNAME "www.$CF_ZONE" "$VERCEL_CNAME"
 fi
 
 echo "==> [2/4] vercel login check"
@@ -107,6 +109,8 @@ else
 fi
 
 echo "==> [3/4] build"
+# 文档站并进同一次部署 → ainnis.net/docs/...
+./scripts/build-docs.sh || echo "  ⚠️  文档构建失败，跳过 /docs（站点其余部分照常发布）"
 npm run build
 
 echo "==> [4/4] deploy to Vercel (CLI)"

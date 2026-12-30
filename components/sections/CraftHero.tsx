@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Reveal } from "@/components/motion/reveal";
 
 /**
- * CraftHero - AceCrush Craft 产品区首屏（plan 001 §4-4）。
+ * CraftHero - AInnis Craft 产品区首屏（plan 001 §4-4）。
  *
  * 由旧 HeroSection.tsx 改名搬家而来：
  *   - 页面 h1 已上移到 BrandHero（品牌级），这里降为 h2 产品头
@@ -73,7 +73,7 @@ export function CraftHero() {
                 {t("secondaryCta")}
               </Link>
               <a
-                href="https://craft-docs.acecrush.dev/"
+                href="https://ainnis.net/docs/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-ghost"

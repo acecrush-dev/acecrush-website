@@ -91,7 +91,7 @@ export function SwingSection() {
             <ArrowRight size={16} weight="bold" aria-hidden />
           </Link>
           <a
-            href="https://swing-analysis-docs.acecrush.dev/"
+            href="https://swing-analysis-docs.ainnis.net/"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost"

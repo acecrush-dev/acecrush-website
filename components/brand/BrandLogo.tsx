@@ -19,7 +19,7 @@ import * as React from "react";
  * props：
  *   - size: img 像素尺寸（默认 32）
  *   - className: 透传外层 div
- *   - alt: a11y，默认 "AceCrush"（plan 001 §4-17：品牌站，不再是单产品名）
+ *   - alt: a11y，默认 "AInnis"（plan 001 §4-17：品牌站，不再是单产品名）
  */
 export interface BrandLogoProps {
   size?: number;
@@ -30,7 +30,7 @@ export interface BrandLogoProps {
 export function BrandLogo({
   size = 32,
   className,
-  alt = "AceCrush",
+  alt = "AInnis",
 }: BrandLogoProps) {
   const PAD = 4;
   const RAD = 8;

@@ -13,7 +13,7 @@ import { TennisBallGlobe } from "@/components/brand/TennisBallGlobe";
 /**
  * BrandHero - 品牌级 hero（plan 001 §4-3 + plan 002 用户追加 2026-09-07）。
  *
- * 从「AceCrush Craft 单产品落地页」升级为品牌站后，首屏承载品牌叙事：
+ * 从「AInnis Craft 单产品落地页」升级为品牌站后，首屏承载品牌叙事：
  *   h1 品牌 headline + subtext + 两张产品简介卡（Craft / Swing Analysis）。
  *
  * 用户 2026-09-07 调整：
@@ -31,7 +31,7 @@ const GLOBE_HEIGHT = 760;
 /**
  * BrandHero - 品牌级 hero（plan 001 §4-3）。
  *
- * 从「AceCrush Craft 单产品落地页」升级为品牌站后，首屏承载品牌叙事：
+ * 从「AInnis Craft 单产品落地页」升级为品牌站后，首屏承载品牌叙事：
  *   h1 品牌 headline + subtext + 两张产品简介卡（Craft / Swing Analysis）。
  *
  * 排布刻意不对称（skill §4.3 ANTI-CENTER BIAS）：桌面两列但左卡略宽
@@ -129,7 +129,7 @@ export function BrandHero() {
               PlatformIcon={AndroidLogo}
               ctaHref="/craft/"
               ctaLabel={tCraft("name")}
-              docsHref="https://craft-docs.acecrush.dev/"
+              docsHref="https://ainnis.net/docs/"
               docsLabel={t("craftCardDocsLabel")}
               tinted
             />
@@ -144,7 +144,7 @@ export function BrandHero() {
               PlatformIcon={Monitor}
               ctaHref="/swing-analysis/"
               ctaLabel={tSwing("name")}
-              docsHref="https://swing-analysis-docs.acecrush.dev/"
+              docsHref="https://swing-analysis-docs.ainnis.net/"
               docsLabel={t("swingCardDocsLabel")}
             />
           </Reveal>

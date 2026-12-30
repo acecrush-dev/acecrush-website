@@ -20,14 +20,14 @@ export const viewport: Viewport = {
  * zh 用户的 <html lang> 由 LocaleLangSync 在 mount 后同步。
  */
 export const metadata: Metadata = {
-  metadataBase: new URL("https://acecrush.dev"),
+  metadataBase: new URL("https://ainnis.net"),
   title: {
-    default: "AceCrush · Tennis Tech Tools",
-    template: "%s · AceCrush",
+    default: "AInnis · Tennis Tech Tools",
+    template: "%s · AInnis",
   },
   description:
-    "On-device tennis tools from AceCrush: AceCrush Craft for grip size, racket profiles and stringing data on Android, and Swing Analysis for automatic swing segmentation on the desktop.",
-  applicationName: "AceCrush",
+    "On-device tennis tools from AInnis: AInnis Craft for grip size, racket profiles, stringing data and smartwatch sessions on Android, and Swing Analysis for automatic swing segmentation on the desktop.",
+  applicationName: "AInnis",
 };
 
 /**
